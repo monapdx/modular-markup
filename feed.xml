@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Modular Markup | New Templates and Widgets</title>
+    <link>https://github.com/monapdx/modular-markup</link>
+    <description>New templates and widgets in the Modular Markup Starter Pack.</description>
+    <atom:link href="https://raw.githubusercontent.com/monapdx/modular-markup/main/feed.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

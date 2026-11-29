@@ -3,6 +3,7 @@
 A collection of editable, offline-friendly HTML browser tools designed for experimentation, organization, tracking, and personal workflows.
 
 [![Download](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-111111?style=for-the-badge)](https://ashpdx.gumroad.com/l/tmuklu)
+[![RSS | Subscribe](https://img.shields.io/badge/RSS%20%7C%20Subscribe-f59e0b?style=for-the-badge)](https://raw.githubusercontent.com/monapdx/modular-markup/main/feed.xml)
 
 These are not static mockups or screenshots.
 
