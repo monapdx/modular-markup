@@ -5,5 +5,12 @@
     <link>https://github.com/monapdx/modular-markup</link>
     <description>New templates and widgets in the Modular Markup Starter Pack.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/modular-markup/main/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dashboard</title>
+      <link>https://github.com/monapdx/modular-markup/blob/main/docs/TEMPLATES/STARTER/widgets/dashboard/dashboard.html</link>
+      <guid isPermaLink="true">https://github.com/monapdx/modular-markup/blob/main/docs/TEMPLATES/STARTER/widgets/dashboard/dashboard.html</guid>
+      <category>Widget</category>
+      <pubDate>Mon, 28 Dec 2026 09:55:26 GMT</pubDate>
+    </item>
   </channel>
 </rss>
